@@ -1,0 +1,7 @@
+let
+    function foo() = bar()
+    var d := 10
+    function bar() = foo()
+in
+
+end
